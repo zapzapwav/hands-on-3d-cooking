@@ -6,6 +6,8 @@
 
 <p align="center"><strong>Hands-on stations show ingredients as flat icons. This mod turns them into food you can see brown, slice, stack and pour.</strong></p>
 
+<p align="center"><strong>Needs at least one of these:</strong><br>Hands On: Kaleidoscope &nbsp;&middot;&nbsp; <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a> &nbsp;&middot;&nbsp; <a href="https://modrinth.com/mod/handson-letsdo">Hands-On Let’s Do</a></p>
+
 <p align="center"><strong>Over 800</strong> ingredients and dishes &nbsp;&middot;&nbsp; <strong>Recipes and saves</strong> are not touched &nbsp;&middot;&nbsp; <strong>Remove it</strong> at any time</p>
 
 <p align="center"><img src="docs/media/kitchen.gif" width="720" alt="A pot, a burger and a pan with 3D food in them, side by side in a kitchen"></p>
@@ -23,7 +25,7 @@
 
 <h3 align="center"><img src="docs/media/head_burgers.png" width="332" alt="Burgers"></h3>
 <p align="center"><img src="docs/media/burger.gif" width="640" alt="A burger built layer by layer on the cutting board"></p>
-<p align="center"><em>Burgers, sandwiches and skewers grow layer by layer. With <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a>.</em></p>
+<p align="center"><em>Burgers, sandwiches and skewers grow layer by layer. With <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a> and <a href="https://modrinth.com/mod/display-delight">Display Delight</a>.</em></p>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -58,7 +60,7 @@
 <p>&nbsp;</p>
 
 <h3 align="center"><img src="docs/media/head_works_with.png" width="423" alt="Works with"></h3>
-<p align="center">Install at least one hands-on mod, or there is nothing to show.</p>
+<p align="center">Install at least one of the first three, or there is nothing to show.</p>
 
 <table align="center" cellpadding="6">
 <tbody>
@@ -66,7 +68,7 @@
 <tr><td>Hands On: Kaleidoscope</td><td>Kaleidoscope Cookery and Tavern stations</td></tr>
 <tr><td><a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a></td><td>Farmer's Delight stations</td></tr>
 <tr><td><a href="https://modrinth.com/mod/handson-letsdo">Hands-On Let's Do</a></td><td>Let's Do stations</td></tr>
-<tr><td><a href="https://modrinth.com/mod/display-delight">Display Delight</a></td><td>More Farmer's Delight dishes in 3D</td></tr>
+<tr><td><a href="https://modrinth.com/mod/display-delight">Display Delight</a></td><td>Farmer's Delight burgers, sandwiches and salads in 3D</td></tr>
 <tr><td><a href="https://modrinth.com/mod/gensokyo-delight-youkais-feasts">Youkais' Feasts</a></td><td>Its ingredients and dishes in 3D</td></tr>
 </tbody>
 </table>
@@ -101,6 +103,7 @@
 <p>재료와 요리 800가지 남짓을 지원합니다. 모르는 재료는 아이콘 그대로입니다.</p>
 <ul>
 <li>Diegesis와 Kaleidoscope Cookery가 꼭 필요하고, 핸즈온 모드(Hands On: Kaleidoscope, Hands-On Delight, Hands-On Let’s Do)가 하나는 있어야 보여 줄 것이 있습니다.</li>
+<li>Farmer’s Delight의 햄버거, 샌드위치, 샐러드를 3D로 보려면 Display Delight도 넣어 주세요. 없으면 아이콘으로 보입니다.</li>
 <li>레시피, 저장, 조리 시간은 건드리지 않습니다. 언제든 빼도 됩니다.</li>
 <li>Farmer’s Delight와 Let’s Do 냄비에 수프와 잼을 붓는 모습은 서버에도 설치해야 나옵니다.</li>
 <li>그림은 Complementary Reimagined 셰이더를 켜고 찍었습니다. 없어도 됩니다.</li>
