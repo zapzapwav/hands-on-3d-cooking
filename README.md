@@ -82,6 +82,8 @@
 
 <p align="center">Resource packs can change or add looks in <code>assets/handson_food3d/lumps.json</code>.</p>
 
+<p align="center"><strong>Found a bug?</strong> Report it on the <a href="https://github.com/zapzapwav/hands-on-3d-cooking/issues">issue page</a> with your mod list and <code>logs/latest.log</code>.<br>The change log is on <a href="https://github.com/zapzapwav/hands-on-3d-cooking">GitHub</a>.</p>
+
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
@@ -106,6 +108,7 @@
 <li>Farmer’s Delight의 햄버거, 샌드위치, 샐러드를 3D로 보려면 Display Delight도 넣어 주세요. 없으면 아이콘으로 보입니다.</li>
 <li>레시피, 저장, 조리 시간은 건드리지 않습니다. 언제든 빼도 됩니다.</li>
 <li>Farmer’s Delight와 Let’s Do 냄비에 수프와 잼을 붓는 모습은 서버에도 설치해야 나옵니다.</li>
+<li>버그는 <a href="https://github.com/zapzapwav/hands-on-3d-cooking/issues">이슈 페이지</a>에 모드 목록과 <code>logs/latest.log</code>를 함께 올려 알려 주세요. 변경 내역은 <a href="https://github.com/zapzapwav/hands-on-3d-cooking">GitHub</a>에 있습니다.</li>
 <li>그림은 Complementary Reimagined 셰이더를 켜고 찍었습니다. 없어도 됩니다.</li>
 <li>비공식 애드온입니다. 위 모드들의 제작자와는 관계가 없습니다.</li>
 </ul>
