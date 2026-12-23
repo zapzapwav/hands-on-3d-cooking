@@ -21,28 +21,28 @@
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<h3 align="center"><img src="docs/media/head_burgers.png" width="333" alt="Burgers"></h3>
+<h3 align="center"><img src="docs/media/head_burgers.png" width="332" alt="Burgers"></h3>
 <p align="center"><img src="docs/media/burger.gif" width="640" alt="A burger built layer by layer on the cutting board"></p>
 <p align="center"><em>Burgers, sandwiches and skewers grow layer by layer. With <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a>.</em></p>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<h3 align="center"><img src="docs/media/head_cooking_pot.png" width="465" alt="Cooking pot"></h3>
+<h3 align="center"><img src="docs/media/head_cooking_pot.png" width="463" alt="Cooking pot"></h3>
 <p align="center"><img src="docs/media/cooking_pot.gif" width="640" alt="Vegetables stirred in a cooking pot until the soup is full of cubes"></p>
 <p align="center"><em>When the pot is done, the soup is full of cubes of what you put in. With <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a>.</em></p>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<h3 align="center"><img src="docs/media/head_roaster.png" width="333" alt="Roaster"></h3>
+<h3 align="center"><img src="docs/media/head_roaster.png" width="332" alt="Roaster"></h3>
 <p align="center"><img src="docs/media/roaster.gif" width="640" alt="Bacon, eggs and butter roasted in the roaster"></p>
 <p align="center"><em>Eggs crack open and bacon crisps up. With <a href="https://modrinth.com/mod/handson-letsdo">Hands-On Let’s Do</a>.</em></p>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<h3 align="center"><img src="docs/media/head_features.png" width="377" alt="Features"></h3>
+<h3 align="center"><img src="docs/media/head_features.png" width="376" alt="Features"></h3>
 <table align="center" cellpadding="6">
 <tbody>
 <tr><th></th><th>What you see</th></tr>
@@ -75,7 +75,7 @@
 
 <p align="center"><img src="docs/media/divider.png" width="834" alt=""></p>
 
-<h3 align="center"><img src="docs/media/head_getting_started.png" width="649" alt="Getting started"></h3>
+<h3 align="center"><img src="docs/media/head_getting_started.png" width="648" alt="Getting started"></h3>
 <p align="center">Put the mod, <a href="https://modrinth.com/mod/diegesis-api">Diegesis</a> and <a href="https://modrinth.com/mod/kaleidoscope-cookery">Kaleidoscope Cookery</a> into the mods folder of the client.<br>Install it on the server too if you want soups and jams to be poured into the Farmer’s Delight and Let’s Do pots there.</p>
 
 <p align="center">Resource packs can change or add looks in <code>assets/handson_food3d/lumps.json</code>.</p>
@@ -83,7 +83,7 @@
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<h3 align="center"><img src="docs/media/head_credits.png" width="317" alt="Credits"></h3>
+<h3 align="center"><img src="docs/media/head_credits.png" width="316" alt="Credits"></h3>
 <p align="center"><sub>Some looks are read from Kaleidoscope Cookery and Tavern, the Let’s Do mods, Farmer’s Delight, Display Delight and Youkais’ Feasts while the game runs. None of their files are included.<br><a href="https://modrinth.com/mod/diegesis-api">Diegesis</a> and the Hands-On mods by Pocky. Clips taken with <a href="https://modrinth.com/shader/complementary-reimagined">Complementary Reimagined</a>, which is not included or needed.<br>Unofficial add-on, not affiliated with the authors above. All Rights Reserved.</sub></p>
 
 <p>&nbsp;</p>
