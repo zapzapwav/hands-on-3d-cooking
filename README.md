@@ -8,7 +8,7 @@
 
 <p align="center"><strong>Hands-on stations show ingredients as flat icons. This mod turns them into food you can see brown, slice, stack and pour.</strong></p>
 
-<p align="center"><img src="docs/media/before_after.gif" width="720" alt="The same burger built twice: flat icons on the left, 3D food on the right"></p>
+<p align="center"><img src="docs/media/before_after.gif" width="720" alt="The same stew cooked twice: flat icons on the left, 3D food on the right"></p>
 
 <p align="center"><strong>Needs at least one of these:</strong><br><a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-kaleidoscope">Hands On: Kaleidoscope</a> &nbsp;&middot;&nbsp; <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a> &nbsp;&middot;&nbsp; <a href="https://modrinth.com/mod/handson-letsdo">Hands-On Let’s Do</a></p>
 
