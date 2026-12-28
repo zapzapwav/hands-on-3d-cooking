@@ -10,7 +10,7 @@
 
 <p align="center"><img src="docs/media/before_after.gif" width="720" alt="The same burger built twice: flat icons on the left, 3D food on the right"></p>
 
-<p align="center"><strong>Needs at least one of these:</strong><br>Hands On: Kaleidoscope &nbsp;&middot;&nbsp; <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a> &nbsp;&middot;&nbsp; <a href="https://modrinth.com/mod/handson-letsdo">Hands-On Let’s Do</a></p>
+<p align="center"><strong>Needs at least one of these:</strong><br><a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-kaleidoscope">Hands On: Kaleidoscope</a> &nbsp;&middot;&nbsp; <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a> &nbsp;&middot;&nbsp; <a href="https://modrinth.com/mod/handson-letsdo">Hands-On Let’s Do</a></p>
 
 <p align="center"><strong>Over 800</strong> ingredients and dishes &nbsp;&middot;&nbsp; <strong>Recipes and saves</strong> are not touched &nbsp;&middot;&nbsp; <strong>Remove it</strong> at any time</p>
 
@@ -22,7 +22,7 @@
 
 <h3 align="center"><img src="docs/media/head_frying_pan.png" width="423" alt="Frying pan"></h3>
 <p align="center"><img src="docs/media/frying_pan.gif" width="640" alt="3D eggs and tomatoes tossed in a frying pan"></p>
-<p align="center"><em>Food browns little by little until it is done. With Hands On: Kaleidoscope.</em></p>
+<p align="center"><em>Food browns little by little until it is done. With <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-kaleidoscope">Hands-On: Kaleidoscope</a>.</em></p>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -67,7 +67,7 @@
 <table align="center" cellpadding="6">
 <tbody>
 <tr><th>Mod</th><th>What it adds</th></tr>
-<tr><td>Hands On: Kaleidoscope</td><td>Kaleidoscope Cookery and Tavern stations</td></tr>
+<tr><td><a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-kaleidoscope">Hands-On: Kaleidoscope</a></td><td>Kaleidoscope Cookery and Tavern stations</td></tr>
 <tr><td><a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a></td><td>Farmer's Delight stations</td></tr>
 <tr><td><a href="https://modrinth.com/mod/handson-letsdo">Hands-On Let's Do</a></td><td>Let's Do stations</td></tr>
 <tr><td><a href="https://modrinth.com/mod/display-delight">Display Delight</a></td><td>Farmer's Delight burgers, sandwiches and salads in 3D</td></tr>
