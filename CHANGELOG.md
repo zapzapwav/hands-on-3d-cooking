@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.1
+
+- Works with Kaleidoscope Cookery 1.8.0, Diegesis 1.0.0-beta.34 and Hands-On Delight 1.11.1
+- If a required mod is missing or its version does not fit, the message at startup now names the version to install
+- A change inside Diegesis or the Hands-On mods no longer stops the game; only that look falls back to the original
+
+---
+
+- Kaleidoscope Cookery 1.8.0, Diegesis 1.0.0-beta.34, Hands-On Delight 1.11.1 에서 된다
+- 필요한 모드가 없거나 버전이 맞지 않으면, 켤 때 뜨는 안내에 설치할 버전이 정확히 나온다
+- Diegesis 나 Hands-On 모드의 안쪽이 바뀌어도 게임이 꺼지지 않는다. 그 부분만 원래 모습으로 보인다
+
 ## 0.1.0
 
 First release. / 첫 배포입니다.
