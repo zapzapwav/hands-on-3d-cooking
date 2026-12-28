@@ -8,6 +8,8 @@
 
 <p align="center"><strong>Hands-on stations show ingredients as flat icons. This mod turns them into food you can see brown, slice, stack and pour.</strong></p>
 
+<p align="center"><img src="docs/media/before_after.gif" width="720" alt="The same burger built twice: flat icons on the left, 3D food on the right"></p>
+
 <p align="center"><strong>Needs at least one of these:</strong><br>Hands On: Kaleidoscope &nbsp;&middot;&nbsp; <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a> &nbsp;&middot;&nbsp; <a href="https://modrinth.com/mod/handson-letsdo">Hands-On Let’s Do</a></p>
 
 <p align="center"><strong>Over 800</strong> ingredients and dishes &nbsp;&middot;&nbsp; <strong>Recipes and saves</strong> are not touched &nbsp;&middot;&nbsp; <strong>Remove it</strong> at any time</p>
@@ -62,8 +64,6 @@
 <p>&nbsp;</p>
 
 <h3 align="center"><img src="docs/media/head_works_with.png" width="423" alt="Works with"></h3>
-<p align="center">Install at least one of the first three, or there is nothing to show.</p>
-
 <table align="center" cellpadding="6">
 <tbody>
 <tr><th>Mod</th><th>What it adds</th></tr>
@@ -80,11 +80,21 @@
 <p align="center"><img src="docs/media/divider.png" width="834" alt=""></p>
 
 <h3 align="center"><img src="docs/media/head_getting_started.png" width="648" alt="Getting started"></h3>
-<p align="center">Put the mod, <a href="https://modrinth.com/mod/diegesis-api">Diegesis</a> and <a href="https://modrinth.com/mod/kaleidoscope-cookery">Kaleidoscope Cookery</a> into the mods folder of the client.<br>Install it on the server too if you want soups and jams to be poured into the Farmer’s Delight and Let’s Do pots there.</p>
+<p><strong>Required</strong>: <a href="https://modrinth.com/mod/diegesis-api">Diegesis</a>, <a href="https://modrinth.com/mod/kaleidoscope-cookery">Kaleidoscope Cookery</a><br>
+<strong>Pick at least one</strong>: <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-kaleidoscope">Hands-On: Kaleidoscope</a>, <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a>, <a href="https://modrinth.com/mod/handson-letsdo">Hands-On Let's Do</a><br>
+<strong>Optional</strong>: <a href="https://modrinth.com/mod/display-delight">Display Delight</a>, <a href="https://modrinth.com/mod/gensokyo-delight-youkais-feasts">Youkais' Feasts</a></p>
 
-<p align="center">Resource packs can change or add looks in <code>assets/handson_food3d/lumps.json</code>.</p>
+<p><strong>Do I need all three Hands-On mods?</strong><br>No. One is enough, and you can add the others later.</p>
 
-<p align="center"><strong>Found a bug?</strong> Report it on the <a href="https://github.com/zapzapwav/hands-on-3d-cooking/issues">issue page</a> with your mod list and <code>logs/latest.log</code>.<br>The change log is on <a href="https://github.com/zapzapwav/hands-on-3d-cooking">GitHub</a>.</p>
+<p><strong>Does the server need it?</strong><br>No, it works on the client alone. Install it on the server too if you want soups and jams to be poured into the Farmer’s Delight and Let’s Do pots there.</p>
+
+<p><strong>Can I add it to an existing world, or remove it later?</strong><br>Yes, both. It does not touch recipes or saves.</p>
+
+<p><strong>Do I need a shader?</strong><br>No. The clips here were taken with one, but the food is 3D without it too.</p>
+
+<p>Resource packs can change or add looks in <code>assets/handson_food3d/lumps.json</code>.</p>
+
+<p><strong>Found a bug?</strong> Report it on the <a href="https://github.com/zapzapwav/hands-on-3d-cooking/issues">issue page</a> with your mod list and <code>logs/latest.log</code>.<br>The change log is on <a href="https://github.com/zapzapwav/hands-on-3d-cooking">GitHub</a>.</p>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
