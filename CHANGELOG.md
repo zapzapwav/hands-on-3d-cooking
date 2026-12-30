@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.1.2
+
+- Kaleidoscope Cookery is now optional. The mod runs with only Hands-On Delight or Hands-On Let's Do
+- New 3D models for whole beef, pork, mutton, chicken and rabbit, and the vanilla fish themselves for cod, salmon and tropical fish, used when Kaleidoscope Cookery is not installed
+- Pufferfish now look like the vanilla pufferfish
+- Whole cod and salmon on a cutting board now face the same way as their icons
+- A single thick food on the Let's Do cutting board is no longer squashed
+- Tested with Diegesis 1.0.0-beta.37 and Hands-On Let's Do 1.4.1
+
+---
+
+- Kaleidoscope Cookery 가 없어도 된다. Hands-On Delight 나 Hands-On Let's Do 만으로 돌아간다
+- 소고기 · 돼지고기 · 양고기 · 닭고기 · 토끼고기의 3D 모델을 새로 만들었고, 대구 · 연어 · 열대어는 바닐라 물고기의 모습 그대로 보인다. Kaleidoscope Cookery 가 없을 때 쓰인다
+- 복어가 바닐라 복어의 모습으로 보인다
+- 도마에 올린 대구와 연어가 아이콘과 같은 쪽을 본다
+- Let's Do 도마에 하나만 올린 두꺼운 재료가 더는 납작하게 눌리지 않는다
+- Diegesis 1.0.0-beta.37, Hands-On Let's Do 1.4.1 에서 시험했다
+
 ## 0.1.1
 
 - Works with Kaleidoscope Cookery 1.8.0, Diegesis 1.0.0-beta.34 and Hands-On Delight 1.11.1

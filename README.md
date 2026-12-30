@@ -80,9 +80,9 @@
 <p align="center"><img src="docs/media/divider.png" width="834" alt=""></p>
 
 <h3 align="center"><img src="docs/media/head_getting_started.png" width="648" alt="Getting started"></h3>
-<p><strong>Required</strong>: <a href="https://modrinth.com/mod/diegesis-api">Diegesis</a>, <a href="https://modrinth.com/mod/kaleidoscope-cookery">Kaleidoscope Cookery</a><br>
+<p><strong>Required</strong>: <a href="https://modrinth.com/mod/diegesis-api">Diegesis</a> (on Minecraft 1.20.1, <a href="https://modrinth.com/mod/kaleidoscope-cookery">Kaleidoscope Cookery</a> too)<br>
 <strong>Pick at least one</strong>: <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-kaleidoscope">Hands-On: Kaleidoscope</a>, <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a>, <a href="https://modrinth.com/mod/handson-letsdo">Hands-On Let's Do</a><br>
-<strong>Optional</strong>: <a href="https://modrinth.com/mod/display-delight">Display Delight</a>, <a href="https://modrinth.com/mod/gensokyo-delight-youkais-feasts">Youkais' Feasts</a></p>
+<strong>Optional</strong>: <a href="https://modrinth.com/mod/kaleidoscope-cookery">Kaleidoscope Cookery</a>, for its own meat and fish models, <a href="https://modrinth.com/mod/display-delight">Display Delight</a>, <a href="https://modrinth.com/mod/gensokyo-delight-youkais-feasts">Youkais' Feasts</a></p>
 
 <p><strong>Do I need all three Hands-On mods?</strong><br>No. One is enough, and you can add the others later.</p>
 
@@ -116,7 +116,7 @@
 </ul>
 <p>재료와 요리 800가지 남짓을 지원합니다. 모르는 재료는 아이콘 그대로입니다.</p>
 <ul>
-<li>Diegesis와 Kaleidoscope Cookery가 꼭 필요하고, 핸즈온 모드(Hands On: Kaleidoscope, Hands-On Delight, Hands-On Let’s Do)가 하나는 있어야 보여 줄 것이 있습니다.</li>
+<li>Diegesis가 꼭 필요하고(마인크래프트 1.20.1에서는 Kaleidoscope Cookery도 필요합니다), 핸즈온 모드(Hands On: Kaleidoscope, Hands-On Delight, Hands-On Let’s Do)가 하나는 있어야 보여 줄 것이 있습니다.</li>
 <li>Farmer’s Delight의 햄버거, 샌드위치, 샐러드를 3D로 보려면 Display Delight도 넣어 주세요. 없으면 아이콘으로 보입니다.</li>
 <li>레시피, 저장, 조리 시간은 건드리지 않습니다. 언제든 빼도 됩니다.</li>
 <li>Farmer’s Delight와 Let’s Do 냄비에 수프와 잼을 붓는 모습은 서버에도 설치해야 나옵니다.</li>
